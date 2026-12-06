@@ -40,6 +40,23 @@ Waiting accounts for **97.4–97.7% of each task's elapsed time** and **97.6% of
 
 The report's 10,000-request / 200-thread / approximately 110-second example is a separate scaling assumption, not a measured comparison. The six-page [Virtual Threads — Learn More](docs/presentation/java21-virtual-threads-explained.pdf) excerpt includes the concepts, comparison, experiment setup, results, and scaling interpretation.
 
+## Spring Boot Development Series
+
+Related public projects, from Java/JDBC foundations to Spring Boot APIs, observability, and applied AI backends. The table also includes the Python companion and async-refactor design. Every project link opens its `main` branch.
+
+| Focus | Project | What it covers |
+| --- | --- | --- |
+| **Java 21 foundation · this project** | **[Cafe Order: JDBC/MySQL and Virtual Threads](https://github.com/ai-agent-orchestrator/java21-cafe-order-virtual-thread/tree/main)** | Order persistence, foreign keys, JDBC CRUD, and virtual-thread execution traces. The concepts and measured results are the main explanation above. |
+| JSON request/response | [Spring Boot JSON RequestBody Practice](https://github.com/ai-agent-orchestrator/spring-boot-json-requestbody-practice/tree/main) | JSON-to-record DTO mapping, validation, controller/service separation, and virtual-thread request handling. |
+| Error contracts | [Spring Boot API Error Contract Practice](https://github.com/ai-agent-orchestrator/spring-boot-api-error-contract-practice/tree/main) | Predictable JSON errors for validation, business rules, and external API failures, with error codes and trace IDs. |
+| Monitoring foundations | [Spring Boot REST API Monitoring Practice](https://github.com/ai-agent-orchestrator/spring-boot-rest-api-monitoring-practice/tree/main) | Actuator health and metrics, Micrometer counters/timers, Prometheus collection, and the Grafana/alerting workflow. |
+| JPA N+1 experiment | [Spring Boot JPA N+1 Observability Practice](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice/tree/main) | Compare lazy loading with fetch join using Postman, SQL logs, and Prometheus SQL-count metrics. |
+| Integrated security observability | [AI Agent Security Observability Lab](https://github.com/ai-agent-orchestrator/ai-agent-security-observability-lab/tree/main) | Extend monitoring into agent behavior metrics, combined risk patterns, and a guardrail-ready policy checker. |
+| Spring Boot + React integration | [Legal Procedure Viewer Assignment](https://github.com/ai-agent-orchestrator/legal-procedure-viewer-assignment/tree/main) | Legal reference APIs, a React viewer, loading/error states, JWT access rules, and Postman contracts. |
+| Applied AI backend | [Legal AI Intake System](https://github.com/ai-agent-orchestrator/legal-ai-intake-system/tree/main) | Legal intake workflows with layered security, staged cost accounting, failure handling, and an operator dashboard. |
+| Python companion | [Legal Intake FastAPI Lab](https://github.com/ai-agent-orchestrator/legal-intake-fastapi-lab/tree/main) | FastAPI intake, security actions, and legal marketing workflows alongside the Spring-based project series. |
+| Async refactor · design and study notes | [Spring Boot Virtual Threads + FastAPI asyncio](https://github.com/ai-agent-orchestrator/spring-fastapi-async-refactor/tree/main) | Refactor plans and phase specifications for virtual threads, asyncio, timeouts, concurrency limits, and before/after comparisons. This repository documents the design rather than a completed implementation. |
+
 ## Project details and full report
 
 The remaining slides cover GitHub Flow, responsibilities, implementation steps, CRUD results, JDBC setup, ERD / foreign keys, storage migration, and future development.
